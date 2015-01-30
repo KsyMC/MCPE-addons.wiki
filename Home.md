@@ -1,1 +1,1 @@
-Welcome to the MCPE-addons wiki!
+### 애드온 강좌에 오신것을 환영합니다!
