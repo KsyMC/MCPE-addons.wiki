@@ -1,4 +1,4 @@
-\#include "mcpe/gui/element/TButton.h"
+\#include "minecraftpe/client/gui/Button.h"
 TButton
 -
 TButton은 아래와 같은 버튼입니다.<br/>
