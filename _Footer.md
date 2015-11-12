@@ -1,1 +1,1 @@
-Copylight ⓒ hfgffgfgd.
+Copylight ⓒ KsyMC All rights Reserved
