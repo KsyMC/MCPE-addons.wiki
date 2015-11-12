@@ -39,7 +39,7 @@ IDA Demo를 실행하여 minecraftpe.so 파일을 열어줍시다. 보이지 않
 
 #제작
 ####vtable 찾기
-쓸데없는 소리들은 그만하고 본격적으로 제작을 해봅시다. 우선 Names 또는 Functions을 클릭하여 Ctrl+F를 눌러 나타나는 검색창에 **"vtable for'클래스명"**을 검색해줍니다. (Functions탭에서는 검색되지 않습니다.) 그뒤 나타나는 함수들을 전부 복사합니다. 아래의 다른 vtable까지 복사하시면 안됩니다!!! 
+쓸데없는 소리들은 그만하고 본격적으로 제작을 해봅시다. 우선 Names 또는 Functions창을 클릭하여 Ctrl+F를 눌러 나타나는 검색창에 **"vtable for'클래스명"**을 검색해줍니다. (Functions탭에서는 검색되지 않습니다.) 그뒤 나타나는 함수들을 전부 복사합니다. 아래의 다른 vtable까지 복사하시면 안됩니다!!! 
 
 ![](http://i.imgur.com/xn9iUVo.png)
 
