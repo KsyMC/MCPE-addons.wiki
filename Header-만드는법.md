@@ -5,7 +5,7 @@
 
 1. IDA Demo
 2. (옵션) Notepad++
-3. minecraftpe.so 파일 **(중요!!)**
+3. 최신 minecraftpe.so 파일 **(중요!!)**
 
 ***
 #설치
