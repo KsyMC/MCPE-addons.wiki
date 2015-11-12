@@ -1,1 +1,1 @@
-copylight ⓒ 2015 KsyMC all rights reserved.
+Copylight ⓒ 2015 KsyMC all rights reserved.
