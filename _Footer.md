@@ -1,1 +1,1 @@
-Copylight ⓒ 2015 KsyMC all rights reserved.
+Copylight ⓒ hfgffgfgd.
