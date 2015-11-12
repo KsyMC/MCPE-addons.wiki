@@ -48,7 +48,7 @@ IDA Demo를 실행하여 minecraftpe.so 파일을 열어줍시다. 보이지 않
 
 ![](http://i.imgur.com/9u7dtXt.png)
 ####헤더 작성
-제거를 마쳤다면, 첫번째 줄에 '#pragma once'를 작성해주세요. 그리고 class 형식을 작성하고, 함수앞에 `virtual void `를 붙여주세요. 생성자와 제거자는 붙이지 않습니다.세미콜론도 붙여주세요.
+제거를 마쳤다면, 첫번째 줄에 `#pragma once`를 작성해주세요. 그리고 class 형식을 작성하고, 함수앞에 `virtual void `를 붙여주세요. 생성자와 제거자는 붙이지 않습니다.세미콜론도 붙여주세요.
 
     #pragma once
     
